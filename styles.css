@@ -1,0 +1,75 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #f7f7f2;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  background:
+    linear-gradient(90deg, rgba(143, 158, 77, 0.08), transparent 22%, transparent 78%, rgba(143, 158, 77, 0.08)),
+    #f7f7f2;
+  color: #2f261f;
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", "YuGothic", Meiryo, sans-serif;
+  letter-spacing: 0;
+}
+
+.lp {
+  width: min(100%, 430px);
+  margin: 0 auto;
+  background: #fff;
+  box-shadow: 0 0 40px rgba(58, 67, 39, 0.08);
+}
+
+.lp-frame {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  aspect-ratio: 941 / 1672;
+  background: #fff;
+}
+
+.lp-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.hotspot {
+  position: absolute;
+  display: block;
+  border-radius: 999px;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: rgba(144, 161, 64, 0.22);
+}
+
+.hotspot:focus-visible {
+  outline: 3px solid rgba(144, 161, 64, 0.78);
+  outline-offset: 4px;
+}
+
+.hotspot-01 {
+  left: 24.8%;
+  top: 86.6%;
+  width: 50.4%;
+  height: 5.5%;
+}
+
+.hotspot-02 {
+  left: 25.5%;
+  top: 90.2%;
+  width: 49.0%;
+  height: 5.4%;
+}
+
+.hotspot-03 {
+  left: 27.0%;
+  top: 94.0%;
+  width: 46.0%;
+  height: 5.0%;
+}
